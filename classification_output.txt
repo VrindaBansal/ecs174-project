@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/vrinda/github/ecs174-project/classify_images.py", line 13, in <module>
+    import anthropic
+ModuleNotFoundError: No module named 'anthropic'
